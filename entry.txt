@@ -1,0 +1,1 @@
+All 42 checks passed. They all test the health endpoint, and the health endpoint just says 'ok'.
